@@ -1,0 +1,4 @@
+note.txt
+state.json
+__pycache__/
+*.pyc
