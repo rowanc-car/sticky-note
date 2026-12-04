@@ -1,4 +1,7 @@
 note.txt
 state.json
+notes.json
+notes.tmp
+notes.corrupt-*.json
 __pycache__/
 *.pyc
