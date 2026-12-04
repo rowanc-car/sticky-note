@@ -5,3 +5,6 @@ notes.tmp
 notes.corrupt-*.json
 __pycache__/
 *.pyc
+build/
+dist/
+*.spec

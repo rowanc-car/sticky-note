@@ -4,12 +4,14 @@ Every note is stored in notes.json next to this file. Right-click a note's heade
 (or click its "..." button) for the menu; the keyboard shortcuts are listed there.
 """
 import json
+import sys
 import tkinter as tk
 from datetime import datetime
 from pathlib import Path
 from tkinter import messagebox
 
-HERE = Path(__file__).parent
+# Inside a PyInstaller .exe __file__ is a temp folder, so keep notes next to the .exe.
+HERE = Path(sys.executable).parent if getattr(sys, "frozen", False) else Path(__file__).parent
 NOTES_FILE = HERE / "notes.json"
 # Written by the original single-note version. Imported on first run, never deleted.
 OLD_NOTE_FILE = HERE / "note.txt"
